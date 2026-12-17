@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">TaskPulse</string>
+    <string name="controls_service_label">TaskPulse Controls</string>
+    <string name="tile_service_label">TaskPulse</string>
+    <string name="app_tagline">Precision Local System Process &amp; Performance Monitor</string>
+    <string name="tab_processes">Processes</string>
+    <string name="tab_performance">Performance</string>
+    <string name="tab_alerts">Alerts</string>
+    <string name="tab_pc_bridge">PC Bridge</string>
+    <string name="usage_access_title">Grant Usage Access for Full Process Insights</string>
+    <string name="usage_access_subtitle">Android requires Usage Access to display recent foreground/background app activity and runtime footprints.</string>
+    <string name="grant_access">Grant Access</string>
+    <string name="notification_channel_urgent_name">Urgent System Alerts</string>
+    <string name="notification_channel_urgent_desc">High-priority threshold warnings and urgent system deadlines</string>
+    <string name="notification_channel_maintenance_name">Scheduled Maintenance</string>
+    <string name="notification_channel_maintenance_desc">Scheduled background cleanup and process sweep reminders</string>
+    <string name="export_rust_bridge">Export Rust PC Bridge Crate</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "TaskPulse",
+  "description": "Windows Task Manager-inspired local Android system monitor and process manager with Device Controls integration, a local Wi-Fi HTTP bridge, and a pure Rust PC ADB + HTTP companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
